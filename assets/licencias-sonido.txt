@@ -1,0 +1,5 @@
+Orquesta: VS Chamber Orchestra Community Edition, Sam Gossner y Simon Dalzell (CC0 1.0). https://github.com/sgossner/VSCO-2-CE
+Coro: FluidR3 GM, Frank Wen (MIT), vía midi-js-soundfonts. https://github.com/gleitz/midi-js-soundfonts
+Pasos, impactos, flechas, trueno, electricidad, explosiones, relincho y cadenas: paquete game-sound-effects (CC0 1.0). Silbidos, barridos y brillos: @fastmotion/sfx (CC0 1.0).
+Aullidos: freesound CC0, vía game-sound-effects. Barrito: original, sobre trompeta de VSCO-2-CE.
+Composición, mezcla y resto de los efectos: originales de La carga de Vardún.
