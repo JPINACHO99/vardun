@@ -1,5 +1,5 @@
 /* al cambiar modelos o texturas hay que subir VERSION */
-const VERSION='vardun-24';
+const VERSION='vardun-25';
 const BASE=['./','index.html','juego.js','app.js','manifest.webmanifest','lib/three.module.min.js','lib/addons/loaders/GLTFLoader.js','lib/addons/utils/SkeletonUtils.js','lib/addons/utils/BufferGeometryUtils.js','iconos/icono-192.png',...["lib/fuentes/alegreya-sans-latin-500-normal.woff2", "lib/fuentes/alegreya-sans-latin-700-normal.woff2", "lib/fuentes/alegreya-sans-latin-800-normal.woff2", "lib/fuentes/grenze-gotisch-latin-600-normal.woff2", "lib/fuentes/grenze-gotisch-latin-800-normal.woff2"]];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(BASE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('vardun-')&&n!==VERSION).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
